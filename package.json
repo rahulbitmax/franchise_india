@@ -1,0 +1,22 @@
+{
+  "name": "franchise-india",
+  "version": "1.0.0",
+  "description": "Backend for admin panel to manage franchisor details",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cloudinary": "^1.41.3",
+    "dotenv": "^8.6.0",
+    "express": "^4.21.2",
+    "mongoose": "^5.13.23",
+    "multer": "^1.4.4"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.4"
+  },
+  "author": "",
+  "license": "ISC"
+}
